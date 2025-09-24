@@ -1,0 +1,217 @@
+/**
+ * Sports Predictions Styles
+ */
+
+ .sports-predictions-container {
+    max-width: 100%;
+    margin: 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Date picker */
+.sp-date-picker {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.sp-date-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sp-date-form label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.sp-date-form input[type="date"] {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.sp-date-submit {
+    padding: 8px 15px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.sp-date-submit:hover {
+    background-color: #5a52e0;
+}
+
+/* Auto-refresh indicators */
+.sp-auto-refresh-indicator {
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.sp-last-updated {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Loading indicator */
+.sp-loading-indicator {
+    padding: 10px;
+    background-color: #e5f3ff;
+    border-left: 3px solid #1e88e5;
+    margin-bottom: 15px;
+    font-size: 14px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
+
+.sp-loading {
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+/* Section styling */
+.sp-prediction-section {
+    margin-bottom: 30px;
+}
+
+.sp-section-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #6c63ff;
+    padding-bottom: 8px;
+}
+
+/* Table styling */
+.sp-prediction-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sp-prediction-table thead {
+    background-color: #f5f5f5;
+}
+
+.sp-prediction-table th,
+.sp-prediction-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.sp-prediction-table th {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Team and matchup styling */
+.sp-matchup-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sp-team-logo {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.sp-team-abbr {
+    font-weight: 600;
+}
+
+/* Player styling */
+.sp-player-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sp-player-name {
+    font-weight: 500;
+}
+
+/* Error and restricted access messages */
+.sp-error,
+.sp-restricted-access,
+.sp-no-data {
+    padding: 15px;
+    border-radius: 4px;
+    background-color: #f8d7da;
+    color: #721c24;
+    margin-bottom: 20px;
+}
+
+.sp-restricted-access {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.sp-no-data {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+    .sp-date-form {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .sp-prediction-table th,
+    .sp-prediction-table td {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+    
+    .sp-team-logo {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+
+.sp-coming-date {
+    background-color: #f0f8ff;
+    border-left: 4px solid #6c63ff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Heading styling */
+.sp-coming-date h3 {
+    color: #333;
+    margin-top: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Paragraph styling */
+.sp-coming-date p {
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.sp-coming-date p:last-child {
+    margin-bottom: 0;
+}
+
